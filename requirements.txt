@@ -1,0 +1,1 @@
+# No pip packages needed. Python 3.9+ with Tkinter and SQLite (both included on Windows installers).
